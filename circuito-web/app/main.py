@@ -542,6 +542,8 @@ def add_monitored(code):
 
 # Exponer ruta base si existe dist
 import os as _os
+import utils.transport
+import utils.session
 _static_dir = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "static")
 if _os.path.isdir(_static_dir):
     app.static_root = _static_dir
